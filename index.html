@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedagogia Legal · Kits de atividades para imprimir</title>
+<meta name="description" content="Kits de atividades prontos para imprimir, alinhados à BNCC, com versão adaptada para crianças autistas (TEA). Pague com Pix e baixe o PDF na hora.">
+<meta property="og:title" content="Pedagogia Legal · da Turminha Legal">
+<meta property="og:description" content="20 atividades por kit: 10 adaptadas para TEA e 10 para crianças típicas. BNCC em cada folha. PDF na hora.">
+<meta property="og:image" content="img/capa-familia.webp">
+<style>
+@font-face{font-family:'Baloo 2';src:url(fontes/baloo2-400.woff2) format('woff2');font-weight:400 500;font-display:swap}
+@font-face{font-family:'Baloo 2';src:url(fontes/baloo2-700.woff2) format('woff2');font-weight:600 700;font-display:swap}
+@font-face{font-family:'Baloo 2';src:url(fontes/baloo2-800.woff2) format('woff2');font-weight:800 900;font-display:swap}
+:root{--azul:#1e1c3b;--texto:#3b3757;--suave:#6b6585;--creme:#FFFBF0;--amarelo:#FFC93C;--amarelo2:#FFE9A8;--verde:#16a34a;--verde2:#15803d;--linha:#ece8f5;--roxo:#5b3fa0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--texto);background:var(--creme);line-height:1.55;font-size:17px;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.f{font-family:'Baloo 2',system-ui,sans-serif;color:var(--azul);line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(255,251,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;flex-direction:column;text-decoration:none}
+.logo b{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:21px;color:var(--azul);letter-spacing:.5px}
+.logo small{font-size:12px;color:var(--suave);font-weight:700;margin-top:-3px}
+nav a{font-weight:700;font-size:15px;text-decoration:none;margin-left:20px;color:var(--texto)}
+nav .btn{margin-left:20px}
+@media(max-width:720px){nav a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;font:700 17px system-ui,sans-serif;padding:14px 22px;cursor:pointer;text-decoration:none;transition:transform .12s,background .12s}
+.btn:active{transform:scale(.97)}
+.btn.v{background:var(--verde);color:#fff;box-shadow:0 4px 0 var(--verde2)}
+.btn.v:hover{background:var(--verde2)}
+.btn.c{background:#fff;color:var(--azul);border:2px solid var(--azul)}
+.btn.p{padding:9px 16px;font-size:15px}
+/* hero */
+.hero{padding:48px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:26px}.hero{padding-top:28px}}
+.tag{display:inline-block;background:var(--amarelo2);color:var(--azul);font-weight:800;font-size:14px;padding:6px 14px;border-radius:99px;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,6vw,52px);font-weight:700}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--amarelo) 62%)}
+.hero p.l{font-size:19px;margin:18px 0 24px;max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-weight:700;font-size:15px}
+.selos span::before{content:"✓ ";color:var(--verde);font-weight:800}
+.leque{position:relative;height:360px}
+.leque img{position:absolute;width:56%;border-radius:12px;box-shadow:0 14px 36px rgba(30,28,59,.18);border:4px solid #fff}
+.leque img:nth-child(1){left:2%;top:34px;transform:rotate(-7deg)}
+.leque img:nth-child(2){left:44%;top:34px;transform:rotate(7deg)}
+.leque img:nth-child(3){left:22%;top:0;z-index:2}
+@media(max-width:860px){.leque{height:300px;max-width:420px;margin:0 auto}}
+/* seções */
+section{padding:52px 0}
+.sec-t{max-width:640px;margin-bottom:28px}
+.sec-t small{font-weight:800;color:var(--roxo);letter-spacing:1.5px;font-size:13px}
+.sec-t h2{font-size:clamp(28px,4.4vw,38px);font-weight:700;margin-top:6px}
+.sec-t p{margin:10px 0 0}
+/* kits */
+.kits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:860px){.kits{grid-template-columns:1fr}}
+.kit{background:#fff;border:1px solid var(--linha);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.kit .capa{display:block;width:100%;aspect-ratio:595/842;object-fit:cover;object-position:top;max-height:330px;background:#dfeefc;cursor:zoom-in;border:0;padding:0}
+.kit .capa img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.kit .in{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.kit h3{font-size:24px;font-weight:600}
+.kit p{margin:6px 0 14px;font-size:16px}
+.kit ul{margin:0 0 16px;padding-left:20px;font-size:15px}
+.kit .rod{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.preco{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:28px;color:var(--azul)}
+.preco small{display:block;font:700 12px system-ui,sans-serif;color:var(--suave)}
+.vamos{background:none;border:0;color:var(--roxo);font:800 15px system-ui,sans-serif;text-decoration:underline;cursor:pointer;padding:0;margin-bottom:12px;align-self:flex-start}
+.combo{margin-top:26px;background:var(--azul);color:#fff;border-radius:22px;padding:26px;display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center}
+.combo h3{color:#fff;font-size:28px}.combo p{margin:6px 0 0;color:#d9d6ea}
+.combo .mini{display:flex}
+.combo .mini img{width:64px;border-radius:6px;border:3px solid #fff;margin-left:-18px;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.combo .mini img:first-child{margin-left:0}
+.combo .preco{color:var(--amarelo);font-size:34px}.combo .preco small{color:#d9d6ea}
+.combo .preco s{font:700 16px system-ui,sans-serif;color:#b9b2cc;margin-right:6px}
+@media(max-width:860px){.combo{grid-template-columns:1fr;text-align:center}.combo .mini{justify-content:center}}
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:p}
+@media(max-width:760px){.passos{grid-template-columns:1fr}}
+.passo{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:22px}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--amarelo);font:700 22px 'Baloo 2',sans-serif;color:var(--azul);margin-bottom:12px}
+.passo h3{font-size:21px;font-weight:600}.passo p{margin:6px 0 0;font-size:16px}
+/* inclusão */
+.inc{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.inc-g{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:860px){.inc-g{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.inc-g{grid-template-columns:1fr}}
+.inc-g div{background:var(--creme);border-radius:16px;padding:18px}
+.inc-g b{font-family:'Baloo 2',sans-serif;font-weight:600;color:var(--azul);font-size:18px;display:block;margin-bottom:4px}
+.inc-g span{font-size:15px}
+/* amostra grátis */
+.gratis{background:var(--amarelo2);border-radius:22px;padding:28px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.gratis h2{font-size:28px;font-weight:700}.gratis p{margin:6px 0 0}
+/* meus kits */
+#meus{display:none;background:#fff;border:3px solid var(--verde);border-radius:22px;padding:24px;margin:26px auto 0}
+#meus h2{font-size:26px}#meus p{margin:6px 0 16px}
+#meus .dls{display:flex;flex-direction:column;gap:10px}
+#meus .btn{justify-content:flex-start}
+/* dúvidas */
+details{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:800;color:var(--azul);cursor:pointer;list-style:none;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font:700 22px 'Baloo 2',sans-serif;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;font-size:16px}
+.seguro{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px;margin-top:20px;display:flex;gap:14px;align-items:flex-start}
+.seguro .ic{font-size:28px;line-height:1}
+.seguro .st{display:block;font-family:'Baloo 2',sans-serif;font-weight:600;font-size:19px;color:var(--azul)}
+.seguro p{margin:4px 0 0;font-size:15px}
+footer{padding:36px 0 50px;text-align:center;font-size:14px;color:var(--suave)}
+footer b{font-family:'Baloo 2',sans-serif;color:var(--azul);font-size:18px}
+/* janelas */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(30,28,59,.72);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.box{background:#fff;border-radius:22px;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:22px;position:relative}
+.box .fec{position:absolute;right:12px;top:10px;border:0;background:var(--linha);width:40px;height:40px;border-radius:50%;font-size:22px;cursor:pointer;color:var(--azul)}
+.box h3{font-size:22px;padding-right:44px}
+.am{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.am img{width:100%;border-radius:10px;border:1px solid var(--linha)}
+@media(max-width:520px){.am{grid-template-columns:1fr}}
+.msg{text-align:center;max-width:420px}
+.msg .gira{width:46px;height:46px;border:5px solid var(--linha);border-top-color:var(--verde);border-radius:50%;margin:6px auto 14px;animation:g 1s linear infinite}
+@keyframes g{to{transform:rotate(360deg)}}
+.msg p{margin:8px 0 16px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#topo"><b>PEDAGOGIA LEGAL</b><small>da Turminha Legal</small></a>
+  <nav><a href="#kits">Kits</a><a href="#como">Como funciona</a><a href="#inclusao">Inclusão (TEA)</a><a href="#duvidas">Dúvidas</a><a class="btn v p" href="#kits">Ver kits</a></nav>
+</div></header>
+
+<main id="topo">
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="tag">Para professoras da Educação Infantil e do 1º ano</span>
+    <h1>Atividades prontas para <em>toda a turma</em>, é só imprimir.</h1>
+    <p class="l">Kits temáticos com 20 atividades: 10 adaptadas para crianças autistas (TEA) e 10 para crianças típicas. Código da BNCC em cada folha. Pague com Pix e baixe o PDF na hora.</p>
+    <div class="cta"><a class="btn v" href="#kits">Escolher meu kit</a><a class="btn c" href="amostra-gratis-pedagogia-legal.pdf" download>Baixar amostra grátis</a></div>
+    <div class="selos"><span>BNCC em cada folha</span><span>Versão adaptada TEA</span><span>Revisado por pedagoga</span><span>Folha A4</span></div>
+  </div>
+  <div class="leque"><img src="img/capa-meio-ambiente.webp" alt="Capa do Kit Meio Ambiente"><img src="img/capa-clima-e-tempo.webp" alt="Capa do Kit Clima e Tempo"><img src="img/capa-familia.webp" alt="Capa do Kit Família"></div>
+</div></div>
+
+<div class="wrap"><div id="meus"><h2 class="f">🎉 Seus kits estão prontos</h2><p>Toque para baixar. Eles ficam guardados nesta página, neste aparelho, para baixar de novo quando quiser.</p><div class="dls"></div></div></div>
+
+<section id="kits"><div class="wrap">
+  <div class="sec-t"><small>KITS DISPONÍVEIS</small><h2>Escolha o tema da semana.</h2><p>Cada kit traz 23 páginas: capa, como usar, 20 atividades e orientações para a professora.</p></div>
+  <div class="kits" id="lista"></div>
+  <div class="combo">
+    <div class="mini"><img src="img/capa-familia.webp" alt=""><img src="img/capa-meio-ambiente.webp" alt=""><img src="img/capa-clima-e-tempo.webp" alt=""></div>
+    <div><h3>Combo 3 kits</h3><p>Família, Meio Ambiente e Clima e Tempo: 60 atividades para um mês inteiro de aula.</p></div>
+    <div><div class="preco" id="pcombo"></div><button class="btn v" data-comprar="combo" style="margin-top:10px">Comprar o combo</button></div>
+  </div>
+</div></section>
+
+<section id="como" style="padding-top:20px"><div class="wrap">
+  <div class="sec-t"><small>COMO FUNCIONA</small><h2>Em 2 minutos o kit está na sua mão.</h2></div>
+  <div class="passos">
+    <div class="passo"><h3>Escolha o kit</h3><p>Veja as folhas de amostra antes de comprar. Um tema ou o combo com os três.</p></div>
+    <div class="passo"><h3>Pague com Pix</h3><p>O pagamento é feito no Mercado Pago, com Pix ou cartão. Você não precisa criar conta aqui.</p></div>
+    <div class="passo"><h3>Baixe e imprima</h3><p>O PDF aparece nesta página assim que o pagamento é aprovado. Imprima quantas vezes precisar para a sua turma.</p></div>
+  </div>
+</div></section>
+
+<section id="inclusao" class="inc"><div class="wrap">
+  <div class="sec-t"><small>INCLUSÃO</small><h2>Toda a turma faz a mesma atividade, cada um do seu jeito.</h2><p>As folhas adaptadas têm o mesmo tema das folhas da turma. Assim ninguém fica com uma folha “diferente” na mão.</p></div>
+  <div class="inc-g">
+    <div><b>Uma instrução por vez</b><span>Frases curtas e um ícone da ação no topo da folha.</span></div>
+    <div><b>Pouca poluição visual</b><span>Desenhos grandes, contornos fortes e espaço para a mão.</span></div>
+    <div><b>Várias formas de responder</b><span>Apontar, falar, colar ou desenhar. Sem pressa, no tempo da criança.</span></div>
+    <div><b>Orientação pronta</b><span>Materiais, adaptações e como registrar, já escritos para você.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="gratis">
+    <div><h2>Quer ver antes?</h2><p>Baixe 3 folhas grátis, uma de cada kit, e teste na sua turma.</p></div>
+    <a class="btn v" href="amostra-gratis-pedagogia-legal.pdf" download>Baixar amostra grátis</a>
+  </div>
+</div></section>
+
+<section id="duvidas" style="padding-top:10px"><div class="wrap" style="max-width:780px">
+  <div class="sec-t"><small>DÚVIDAS</small><h2>Perguntas frequentes</h2></div>
+  <details><summary>Como recebo o kit?</summary><p>Assim que o Mercado Pago aprova o pagamento, você volta para esta página e aparece o botão para baixar o PDF. Com Pix, isso leva poucos segundos.</p></details>
+  <details><summary>Posso imprimir quantas vezes?</summary><p>Sim. Imprima quantas cópias precisar para a sua turma e para as próximas. Só pedimos que não revenda nem compartilhe o arquivo em grupos.</p></details>
+  <details><summary>Perdi o arquivo. E agora?</summary><p>Abra esta página no mesmo celular ou computador da compra: o botão de baixar continua lá. Se trocou de aparelho, mande mensagem no nosso Instagram com o comprovante.</p></details>
+  <details><summary>Para qual idade servem?</summary><p>Educação Infantil (4 e 5 anos) e 1º ano do Ensino Fundamental. O código e o objetivo da BNCC estão no rodapé de cada folha.</p></details>
+  <details><summary>Quem fez o material?</summary><p>Uma pedagoga da Educação Infantil, com os desenhos da Turminha Legal, a mesma marca do Gibi Legal.</p></details>
+  <div class="seguro"><div class="ic">🔒</div><div><span class="st">Compra segura</span><p>O pagamento é processado pelo Mercado Pago. Nós não vemos os dados do seu cartão nem da sua conta. Dúvidas? Fale com a gente pelo Instagram <a href="https://ig.me/m/turminhaelegal" target="_blank" rel="noopener"><b>@turminhaelegal</b></a>.</p></div></div>
+</div></section>
+</main>
+
+<footer><b>Pedagogia Legal</b><br>uma marca da Turminha Legal · <a href="https://www.instagram.com/turminhaelegal" target="_blank" rel="noopener">@turminhaelegal</a></footer>
+
+<div class="ov" id="ovAm"><div class="box"><button class="fec" aria-label="Fechar">×</button><h3 class="f" id="amT"></h3><div class="am" id="amI"></div><button class="btn v" id="amC" style="width:100%"></button></div></div>
+<div class="ov" id="ovMsg"><div class="box msg"><div class="gira" id="mG"></div><h3 class="f" id="mT"></h3><p id="mP"></p><button class="btn v" id="mB" hidden></button></div></div>
+
+<script>
+{
+// ============================================================
+// Loja da Pedagogia Legal
+// Os kits ficam trancados (kits/*.bin). Depois do pagamento,
+// o servidor devolve a chave e o PDF é aberto aqui no aparelho.
+// ============================================================
+const SERVIDOR = 'https://gibi-legal-pagamento.betoeeliana19.workers.dev';
+const KITS = {
+  'familia':       { nome: 'Kit Família',       preco: 9.90, desc: 'Quem mora comigo, sentimentos, a casa e a rotina da família.', itens: ['Quem mora comigo? e retrato da família', 'Como eu me sinto com minha família', 'Contagem, tamanhos e sequências'] },
+  'meio-ambiente': { nome: 'Kit Meio Ambiente', preco: 9.90, desc: 'Cuidar da natureza, separar o lixo e plantar uma sementinha.', itens: ['Coleta seletiva e cores das lixeiras', 'Natureza ou lixo?', 'Da semente à planta'] },
+  'clima-e-tempo': { nome: 'Kit Clima e Tempo', preco: 9.90, desc: 'Sol, chuva, nuvem e vento: observar o céu e se vestir para o dia.', itens: ['Como está o tempo hoje?', 'Roupas para o frio e o calor', 'O tempo da semana'] },
+  'combo':         { nome: 'Combo 3 Kits',      preco: 19.90, libera: ['familia', 'meio-ambiente', 'clima-e-tempo'] }
+};
+const $ = s => document.querySelector(s);
+const real = v => 'R$ ' + v.toFixed(2).replace('.', ',');
+
+// INÍCIO FUNÇÃO: guarda (lê e grava dados no aparelho, sem quebrar se o navegador bloquear)
+const guarda = {
+  ler(k, pad) { try { return JSON.parse(localStorage.getItem(k)) || pad; } catch (e) { return pad; } },
+  gravar(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+// FIM FUNÇÃO: guarda
+
+// INÍCIO FUNÇÃO: montaKits (desenha os cartões dos kits)
+function montaKits() {
+  let h = '';
+  for (const k of ['familia', 'meio-ambiente', 'clima-e-tempo']) {
+    const x = KITS[k];
+    h += `<article class="kit">
+      <button class="capa" data-amostra="${k}" aria-label="Ver amostra do ${x.nome}"><img src="img/capa-${k}.webp" alt="Capa do ${x.nome}" loading="lazy"></button>
+      <div class="in"><h3>${x.nome}</h3><p>${x.desc}</p>
+      <ul>${x.itens.map(i => '<li>' + i + '</li>').join('')}<li>10 folhas TEA + 10 folhas típicas</li></ul>
+      <button class="vamos" data-amostra="${k}">Ver 2 folhas de amostra</button>
+      <div class="rod"><div class="preco">${real(x.preco)}<small>PDF · 23 páginas</small></div><button class="btn v" data-comprar="${k}">Comprar</button></div></div>
+    </article>`;
+  }
+  $('#lista').innerHTML = h;
+  const soma = 3 * KITS.familia.preco;
+  $('#pcombo').innerHTML = `<s>${real(soma)}</s>${real(KITS.combo.preco)}<small>economize ${real(soma - KITS.combo.preco)}</small>`;
+}
+// FIM FUNÇÃO: montaKits
+
+// INÍCIO FUNÇÃO: abreAmostra (mostra 2 folhas do kit antes da compra)
+function abreAmostra(k) {
+  const x = KITS[k];
+  $('#amT').textContent = x.nome + ' · amostra';
+  $('#amI').innerHTML = [1, 2].map(i => `<img src="img/amostra-${k}-${i}.webp" alt="Folha de amostra ${i} do ${x.nome}">`).join('');
+  $('#amC').textContent = 'Comprar o ' + x.nome + ' · ' + real(x.preco);
+  $('#amC').dataset.comprar = k;
+  $('#ovAm').classList.add('on');
+}
+// FIM FUNÇÃO: abreAmostra
+
+// INÍCIO FUNÇÃO: aviso (janela de mensagem: carregando, sucesso ou erro)
+function aviso(titulo, texto, girando, botao, acao) {
+  $('#mT').textContent = titulo; $('#mP').textContent = texto;
+  $('#mG').hidden = !girando;
+  const b = $('#mB'); b.hidden = !botao; b.textContent = botao || ''; b.onclick = acao || fechaAviso;
+  $('#ovMsg').classList.add('on');
+}
+function fechaAviso() { $('#ovMsg').classList.remove('on'); }
+// FIM FUNÇÃO: aviso
+
+// INÍCIO FUNÇÃO: chama (conversa com o servidor de pagamento)
+async function chama(rota, dados) {
+  const r = await fetch(SERVIDOR + rota, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dados) });
+  return r.json();
+}
+// FIM FUNÇÃO: chama
+
+// INÍCIO FUNÇÃO: comprar (cria a cobrança e abre o Mercado Pago)
+async function comprar(k) {
+  $('#ovAm').classList.remove('on');
+  const nonce = [...crypto.getRandomValues(new Uint8Array(12))].map(b => 'abcdefghijklmnopqrstuvwxyz0123456789'[b % 36]).join('');
+  const pend = guarda.ler('pl_pend', []).filter(p => Date.now() - p.t < 7 * 864e5);
+  pend.push({ kit: k, nonce, t: Date.now() }); guarda.gravar('pl_pend', pend);
+  aviso('Abrindo o pagamento seguro…', 'Você vai para o Mercado Pago. Depois de pagar, volte para esta página para baixar.', true);
+  try {
+    const j = await chama('/kit/criar', { kit: k, nonce });
+    if (!j.link) throw new Error(j.erro || 'sem link');
+    location.href = j.link;
+  } catch (e) {
+    aviso('Não conseguimos abrir o pagamento', 'Verifique a internet e tente de novo. Nada foi cobrado.', false, 'Tentar de novo', () => comprar(k));
+  }
+}
+// FIM FUNÇÃO: comprar
+
+// INÍCIO FUNÇÃO: confere (pergunta ao servidor se o pedido foi pago; guarda as chaves)
+async function confere(p) {
+  const j = await chama('/kit/liberar', { kit: p.kit, nonce: p.nonce });
+  if (!j.ok) return false;
+  const compras = guarda.ler('pl_compras', {});
+  Object.assign(compras, j.chaves); guarda.gravar('pl_compras', compras);
+  guarda.gravar('pl_pend', guarda.ler('pl_pend', []).filter(x => x.nonce !== p.nonce));
+  return true;
+}
+// FIM FUNÇÃO: confere
+
+// INÍCIO FUNÇÃO: aguardaPagamento (na volta do Mercado Pago, espera a confirmação por até 3 minutos)
+async function aguardaPagamento(p) {
+  aviso('Confirmando seu pagamento…', 'Com Pix, isso leva poucos segundos. Não feche esta página.', true);
+  for (let i = 0; i < 45; i++) {
+    try { if (await confere(p)) { mostraMeus(); aviso('Pagamento aprovado! 🎉', 'Seu kit já está liberado para baixar.', false, 'Baixar agora', () => { fechaAviso(); $('#meus').scrollIntoView({ behavior: 'smooth', block: 'center' }); }); return; } } catch (e) {}
+    await new Promise(r => setTimeout(r, 4000));
+  }
+  aviso('Ainda não recebemos a confirmação', 'Se você pagou, aguarde um pouco e toque em verificar. Se o pagamento não foi feito, nada foi cobrado.', false, 'Verificar de novo', () => aguardaPagamento(p));
+}
+// FIM FUNÇÃO: aguardaPagamento
+
+// INÍCIO FUNÇÃO: mostraMeus (mostra os botões de download dos kits já comprados)
+function mostraMeus() {
+  const compras = guarda.ler('pl_compras', {}), ks = Object.keys(compras).filter(k => KITS[k]);
+  $('#meus').style.display = ks.length ? 'block' : 'none';
+  $('#meus .dls').innerHTML = ks.map(k => `<button class="btn v" data-baixar="${k}">⬇ Baixar ${KITS[k].nome} (PDF)</button>`).join('');
+}
+// FIM FUNÇÃO: mostraMeus
+
+// INÍCIO FUNÇÃO: baixar (destranca o PDF com a chave e salva no aparelho)
+async function baixar(k, bt) {
+  const txt = bt.textContent; bt.textContent = 'Preparando o PDF…'; bt.disabled = true;
+  try {
+    const chave = guarda.ler('pl_compras', {})[k];
+    const bin = new Uint8Array(await (await fetch('kits/' + k + '.bin', { cache: 'no-store' })).arrayBuffer());
+    const raw = Uint8Array.from(atob(chave), c => c.charCodeAt(0));
+    const ck = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+    const pdf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bin.slice(0, 12) }, ck, bin.slice(12));
+    const url = URL.createObjectURL(new Blob([pdf], { type: 'application/pdf' }));
+    const a = document.createElement('a'); a.href = url; a.download = KITS[k].nome.replace(/ /g, '-') + '-Pedagogia-Legal.pdf';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    bt.textContent = '✓ ' + KITS[k].nome + ' baixado · baixar de novo';
+  } catch (e) {
+    bt.textContent = txt;
+    aviso('Não conseguimos abrir o arquivo', 'Verifique a internet e tente de novo. Se continuar, fale com a gente no Instagram @turminhaelegal.', false, 'Ok');
+  }
+  bt.disabled = false;
+}
+// FIM FUNÇÃO: baixar
+
+// INÍCIO FUNÇÃO: inicio (prepara a página e trata a volta do Mercado Pago)
+function inicio() {
+  montaKits(); mostraMeus();
+  document.addEventListener('click', e => {
+    const c = e.target.closest('[data-comprar]'), a = e.target.closest('[data-amostra]'), b = e.target.closest('[data-baixar]');
+    if (c) comprar(c.dataset.comprar);
+    else if (a) abreAmostra(a.dataset.amostra);
+    else if (b) baixar(b.dataset.baixar, b);
+    else if (e.target.closest('.fec') || e.target.classList.contains('ov')) e.target.closest('.ov').classList.remove('on');
+  });
+  const q = new URLSearchParams(location.search);
+  history.replaceState(null, '', location.pathname);
+  if (q.get('pago') === '0') { aviso('O pagamento não foi concluído', 'Nada foi cobrado. Você pode tentar de novo quando quiser.', false, 'Ok'); return; }
+  const k = q.get('k'), n = q.get('n');
+  if (q.get('pago') === '1' && KITS[k] && /^[a-z0-9]{8,16}$/.test(n || '')) { aguardaPagamento({ kit: k, nonce: n }); return; }
+  // quem pagou mas não voltou pela página: confere em silêncio os pedidos guardados
+  for (const p of guarda.ler('pl_pend', [])) confere(p).then(ok => ok && mostraMeus()).catch(() => {});
+}
+// FIM FUNÇÃO: inicio
+inicio();
+}
+</script>
+</body>
+</html>
